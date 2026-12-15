@@ -19,3 +19,6 @@
 - README.log
 - skills.md
 - projects.md
+ ## Достижения и планы 
+
+ Подробнее в файл [achievements.md](achievements.md)
